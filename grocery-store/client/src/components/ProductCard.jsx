@@ -22,7 +22,7 @@ const ProductCard = ({ product }) => {
           className="group-hover:scale-105 transition max-w-26 md:max-w-36 max-h-[130px] object-contain"
           src={product.image}
           alt={product.name}
-          onError={(e) => { e.target.src = 'https://via.placeholder.com/200x200?text=No+Image'; }}
+          onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/200x200?text=No+Image'; }}
         />
       </div>
       <div className="text-gray-500/60 text-sm">
